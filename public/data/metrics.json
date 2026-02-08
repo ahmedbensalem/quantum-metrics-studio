@@ -1,0 +1,33 @@
+{
+  "monthly": [
+    {"month":"2025-01","revenueM":4.2,"grossMargin":61,"nrr":111,"availability":99.89,"conversion":3.8,"cac":760,"ltv":3920},
+    {"month":"2025-02","revenueM":4.5,"grossMargin":62,"nrr":112,"availability":99.91,"conversion":3.9,"cac":748,"ltv":3980},
+    {"month":"2025-03","revenueM":4.9,"grossMargin":62.5,"nrr":113,"availability":99.92,"conversion":4.0,"cac":742,"ltv":4050},
+    {"month":"2025-04","revenueM":5.3,"grossMargin":63,"nrr":114,"availability":99.93,"conversion":4.1,"cac":735,"ltv":4110},
+    {"month":"2025-05","revenueM":5.7,"grossMargin":63.8,"nrr":115,"availability":99.94,"conversion":4.2,"cac":726,"ltv":4200},
+    {"month":"2025-06","revenueM":6.0,"grossMargin":64.1,"nrr":116,"availability":99.95,"conversion":4.2,"cac":720,"ltv":4270},
+    {"month":"2025-07","revenueM":6.3,"grossMargin":64.5,"nrr":117,"availability":99.95,"conversion":4.3,"cac":712,"ltv":4360},
+    {"month":"2025-08","revenueM":6.6,"grossMargin":65,"nrr":118,"availability":99.96,"conversion":4.4,"cac":705,"ltv":4430},
+    {"month":"2025-09","revenueM":6.9,"grossMargin":65.6,"nrr":119,"availability":99.96,"conversion":4.5,"cac":697,"ltv":4510},
+    {"month":"2025-10","revenueM":7.2,"grossMargin":66.1,"nrr":120,"availability":99.97,"conversion":4.6,"cac":692,"ltv":4580},
+    {"month":"2025-11","revenueM":7.6,"grossMargin":66.5,"nrr":121,"availability":99.97,"conversion":4.8,"cac":686,"ltv":4660},
+    {"month":"2025-12","revenueM":8.0,"grossMargin":67.2,"nrr":122,"availability":99.98,"conversion":4.9,"cac":678,"ltv":4750}
+  ],
+  "regions": [
+    {"region":"North America","pipelineM":12.8,"winRate":31,"retention":94,"expansion":18},
+    {"region":"EMEA","pipelineM":9.6,"winRate":29,"retention":92,"expansion":15},
+    {"region":"APAC","pipelineM":7.4,"winRate":27,"retention":91,"expansion":14},
+    {"region":"LATAM","pipelineM":4.1,"winRate":24,"retention":89,"expansion":11}
+  ],
+  "funnel": [
+    {"stage":"Website Visitors","count":320000},
+    {"stage":"Product Trials","count":38600},
+    {"stage":"Qualified Opportunities","count":11800},
+    {"stage":"Closed Won","count":2460}
+  ],
+  "narratives": [
+    "Revenue acceleration is driven by improved conversion and lower acquisition cost.",
+    "Gross margin growth tracks infrastructure optimization and better workload efficiency.",
+    "NRR trend indicates strong enterprise expansion beyond initial contract value."
+  ]
+}

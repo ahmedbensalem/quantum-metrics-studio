@@ -1,0 +1,10 @@
+{
+  "name": "quantum-metrics-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synthetic metrics command center with deep KPI analytics and scenario narratives.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

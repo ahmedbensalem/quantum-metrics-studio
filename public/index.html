@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quantum Metrics Studio</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="background-grid"></div>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Executive Analytics</p>
+          <h1>Quantum Metrics Studio</h1>
+        </div>
+        <div class="controls">
+          <label for="seriesSelect">Trend series</label>
+          <select id="seriesSelect">
+            <option value="revenueM">Revenue ($M)</option>
+            <option value="grossMargin">Gross Margin (%)</option>
+            <option value="nrr">NRR (%)</option>
+            <option value="conversion">Conversion (%)</option>
+          </select>
+        </div>
+      </header>
+
+      <section id="kpiGrid" class="kpi-grid"></section>
+
+      <section class="charts">
+        <article class="card wide">
+          <h2>12-Month Trend</h2>
+          <canvas id="trendCanvas" width="920" height="300"></canvas>
+        </article>
+        <article class="card">
+          <h2>Funnel Efficiency</h2>
+          <canvas id="funnelCanvas" width="420" height="300"></canvas>
+        </article>
+        <article class="card">
+          <h2>CAC vs LTV</h2>
+          <canvas id="ratioCanvas" width="420" height="300"></canvas>
+        </article>
+      </section>
+
+      <section class="table-section card">
+        <h2>Regional Performance</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th>Pipeline ($M)</th>
+              <th>Win Rate</th>
+              <th>Retention</th>
+              <th>Expansion</th>
+            </tr>
+          </thead>
+          <tbody id="regionsBody"></tbody>
+        </table>
+      </section>
+
+      <section class="narrative card">
+        <h2>Leadership Narrative</h2>
+        <ul id="narrativeList"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
